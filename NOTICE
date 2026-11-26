@@ -1,0 +1,12 @@
+linkedin-pop
+
+Inspired by pbakaus/impeccable (https://github.com/pbakaus/impeccable), a design skill
+for AI coding agents, licensed under the Apache License 2.0.
+
+Ideas adapted from it, rewritten for LinkedIn graphics: amplifying what a design system
+already owns instead of adding effects, one decisive move per round, color roles rather
+than swatches, a motion thesis with one focal moment, and scoring with an independent
+reviewer to avoid anchoring.
+
+No text or code from impeccable is included in this skill. All wording, the six-line
+rating, the five-rung ladder and the feed_check.py script are original to this project.
